@@ -1,32 +1,36 @@
 {
-    "products": [
-        {
-            "name": "iPhone XR",
-            "storage": "64GB",
-            "color": "Trắng",
-            "battery": 100,
-            "price": 2999000
-        },
-        {
-            "name": "iPhone 11",
-            "storage": "256GB",
-            "color": "Vàng",
-            "battery": 91,
-            "price": 4550000
-        },
-        {
-            "name": "iPhone 12",
-            "storage": "64GB",
-            "color": "Trắng",
-            "battery": 100,
-            "price": 5650000
-        },
-        {
-            "name": "iPhone 13",
-            "storage": "128GB",
-            "color": "Hồng",
-            "battery": 96,
-            "price": 6999000
-        }
-    ]
+  "products": [
+    {
+      "name": "iPhone 13 Pro Max",
+      "image": "/images/pasted-image-1797215691960.png",
+      "storage": "128GB",
+      "color": "Xanh",
+      "battery": 100,
+      "price": 8900000
+    },
+    {
+      "name": "iPhone 11",
+      "image": "",
+      "storage": "256GB",
+      "color": "Vàng",
+      "battery": 91,
+      "price": 4550000
+    },
+    {
+      "name": "iPhone 12",
+      "image": "",
+      "storage": "64GB",
+      "color": "Trắng",
+      "battery": 100,
+      "price": 5650000
+    },
+    {
+      "name": "iPhone 13",
+      "image": "",
+      "storage": "128GB",
+      "color": "Hồng",
+      "battery": 96,
+      "price": 6999000
+    }
+  ]
 }
