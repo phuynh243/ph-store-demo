@@ -1,0 +1,32 @@
+{
+    "products": [
+        {
+            "name": "iPhone XR",
+            "storage": "64GB",
+            "color": "Trắng",
+            "battery": 100,
+            "price": 2999000
+        },
+        {
+            "name": "iPhone 11",
+            "storage": "256GB",
+            "color": "Vàng",
+            "battery": 91,
+            "price": 4550000
+        },
+        {
+            "name": "iPhone 12",
+            "storage": "64GB",
+            "color": "Trắng",
+            "battery": 100,
+            "price": 5650000
+        },
+        {
+            "name": "iPhone 13",
+            "storage": "128GB",
+            "color": "Hồng",
+            "battery": 96,
+            "price": 6999000
+        }
+    ]
+}
