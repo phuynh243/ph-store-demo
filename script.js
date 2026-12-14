@@ -7,16 +7,38 @@ fetch("data/products.json")
             const card = document.createElement("div");
             card.className = "product";
 
-            card.innerHTML = `
-                <h2>${product.name}</h2>
-                <p>Dung lượng: ${product.storage}</p>
-                <p>Màu sắc: ${product.color}</p>
-                <p>Pin: ${product.battery}%</p>
-                <p class="price">
-                    ${product.price.toLocaleString("vi-VN")} đ
-                </p>
-                <button>Liên hệ mua</button>
-            `;
+            if (product.image) {
+                const img = document.createElement("img");
+                img.src = product.image;
+                img.alt = product.name;
+                card.appendChild(img);
+            }
+
+            const name = document.createElement("h2");
+            name.textContent = product.name;
+            card.appendChild(name);
+
+            const details = [
+                `Dung lượng: ${product.storage}`,
+                `Màu sắc: ${product.color}`,
+                `Pin: ${product.battery}%`
+            ];
+
+            details.forEach(detail => {
+                const p = document.createElement("p");
+                p.textContent = detail;
+                card.appendChild(p);
+            });
+
+            const price = document.createElement("p");
+            price.className = "price";
+            price.textContent =
+                product.price.toLocaleString("vi-VN") + " đ";
+            card.appendChild(price);
+
+            const button = document.createElement("button");
+            button.textContent = "Liên hệ mua";
+            card.appendChild(button);
 
             container.appendChild(card);
         });

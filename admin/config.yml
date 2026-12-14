@@ -1,0 +1,50 @@
+backend:
+  name: github
+  repo: phuynh243/ph-store-demo
+  branch: main
+
+media_folder: images
+public_folder: images
+
+collections:
+  - name: inventory
+    label: Quản lý sản phẩm
+    files:
+      - name: product_list
+        label: Danh sách điện thoại
+        file: data/products.json
+        format: json
+        fields:
+          - label: Sản phẩm
+            name: products
+            widget: list
+            fields:
+              - label: Tên điện thoại
+                name: name
+                widget: string
+
+              - label: Hình ảnh sản phẩm
+                name: image
+                widget: image
+                required: false
+
+              - label: Dung lượng
+                name: storage
+                widget: string
+
+              - label: Màu sắc
+                name: color
+                widget: string
+
+              - label: Phần trăm pin
+                name: battery
+                widget: number
+                value_type: int
+                min: 0
+                max: 100
+
+              - label: Giá bán
+                name: price
+                widget: number
+                value_type: int
+                min: 0
