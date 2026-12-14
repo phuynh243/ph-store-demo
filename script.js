@@ -9,7 +9,7 @@ fetch("data/products.json")
 
             if (product.image) {
                 const img = document.createElement("img");
-                img.src = product.image;
+                img.src = product.image.replace(/^\/+/, "");
                 img.alt = product.name;
                 card.appendChild(img);
             }
